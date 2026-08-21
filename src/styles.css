@@ -1332,6 +1332,10 @@ button {
 
 .chapter-heading-top b {
   color: var(--acid);
+  max-width: min(52vw, 620px);
+  text-align: right;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 .chapter-heading-grid {
@@ -2998,6 +3002,7 @@ button {
 
 .foundation-panel-head {
   min-height: 46px;
+  margin: 0;
   padding: 0 15px;
   display: flex;
   align-items: center;
@@ -3019,7 +3024,7 @@ button {
   letter-spacing: 0.07em;
 }
 
-.foundation-panel h3 {
+.foundation-panel h4 {
   margin: 13px 0 8px;
   font-size: 17px;
   line-height: 1.25;
@@ -3036,6 +3041,52 @@ button {
 .foundation-panel small {
   display: block;
   margin-top: 8px;
+}
+
+.foundation-panel-leadership {
+  grid-column: 1 / -1;
+}
+
+.foundation-panel-records {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.foundation-panel-records > article {
+  min-width: 0;
+}
+
+.foundation-panel-records > article + article {
+  border-top: 0;
+  border-left: 1px solid var(--line);
+}
+
+.foundation-record-organization {
+  margin-bottom: 8px !important;
+  color: var(--ink-soft) !important;
+  font: 700 9px/1.45 var(--mono) !important;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.intro-role,
+.cover-status,
+.cover-kicker,
+.cover-credentials b,
+.identity-record strong,
+.profile-narrative > p,
+.skill-spec h3,
+.skill-spec-trigger > p,
+.skill-spec-detail p,
+.career-record-title > p,
+.career-record-title h3,
+.career-record-detail,
+.foundation-panel h3,
+.foundation-panel h4,
+.foundation-panel p,
+.foundation-panel small,
+.contact-final-mark b {
+  overflow-wrap: anywhere;
 }
 
 /* Contact dispatch */
@@ -3570,6 +3621,15 @@ button {
     grid-template-columns: 1fr;
   }
 
+  .foundation-panel-records {
+    grid-template-columns: 1fr;
+  }
+
+  .foundation-panel-records > article + article {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
   .dispatch-vault {
     min-height: 480px;
   }
@@ -3755,6 +3815,7 @@ button {
 
   .chapter-heading-top b {
     grid-column: 1 / -1;
+    max-width: none;
   }
 
   .chapter-heading h2 {

@@ -13,6 +13,7 @@ import {
   Printer,
   Radio,
   Sparkles,
+  Users,
 } from 'lucide-react'
 import {
   AnimatePresence,
@@ -180,9 +181,15 @@ function App() {
     experience,
     education,
     professionalFocus,
+    leadership = [],
   } = content
   const navItems = copy.nav.items
   const overlayVisible = introVisible && !printMode
+  const experienceAudit = [
+    `${String(experience.length).padStart(2, '0')} ${copy.counts.careers}`,
+    `${String(education.length).padStart(2, '0')} ${copy.counts.education}`,
+    `${String(leadership.length).padStart(2, '0')} ${copy.counts.community}`,
+  ].join(' · ')
 
   const enterPortfolio = useCallback(() => {
     setIntroVisible(false)
@@ -442,7 +449,7 @@ function App() {
         </section>
 
         <section id="experience" data-nav-section className="records-section archive-page chapter-page">
-          <SectionHeading {...copy.sections.experience} audit={`${String(experience.length).padStart(2, '0')} ${copy.counts.careers}`} />
+          <SectionHeading {...copy.sections.experience} audit={experienceAudit} />
           <div className="career-ledger">
             {experience.map((item, index) => (
               <motion.article className="career-record" key={item.code} variants={fadeLeft} initial="hidden" whileInView="visible" viewport={revealViewport}>
@@ -455,14 +462,29 @@ function App() {
           </div>
 
           <div className="foundation-grid">
-            <motion.div className="foundation-panel" variants={fadeUp} initial="hidden" whileInView="visible" viewport={revealViewport}>
-              <div className="foundation-panel-head"><GraduationCap size={17} aria-hidden="true" /> {copy.experience.academic}</div>
-              {education.map((item) => <article key={item.code}><span>{item.code} / {item.period}</span><h3>{item.degree}</h3><p>{item.school}</p>{item.note && <small>{item.note}</small>}</article>)}
-            </motion.div>
-            <motion.div className="foundation-panel" variants={fadeUp} initial="hidden" whileInView="visible" viewport={revealViewport}>
-              <div className="foundation-panel-head"><Focus size={17} aria-hidden="true" /> {copy.experience.focus}</div>
-              {professionalFocus.map((item, index) => <article className="leadership-record" key={item.title}><span>FOCUS-0{index + 1}</span><h3>{item.title}</h3><p>{item.text}</p></article>)}
-            </motion.div>
+            <motion.section className="foundation-panel" aria-labelledby="education-records-title" variants={fadeUp} initial="hidden" whileInView="visible" viewport={revealViewport}>
+              <h3 className="foundation-panel-head" id="education-records-title"><GraduationCap size={17} aria-hidden="true" /> {copy.experience.academic}</h3>
+              {education.map((item) => <article key={item.code}><span>{item.code} / {item.period}</span><h4>{item.degree}</h4><p>{item.school}</p>{item.note && <small>{item.note}</small>}</article>)}
+            </motion.section>
+            <motion.section className="foundation-panel" aria-labelledby="core-competencies-title" variants={fadeUp} initial="hidden" whileInView="visible" viewport={revealViewport}>
+              <h3 className="foundation-panel-head" id="core-competencies-title"><Focus size={17} aria-hidden="true" /> {copy.experience.focus}</h3>
+              {professionalFocus.map((item) => <article className="leadership-record" key={item.id}><span>{item.id}</span><h4>{item.title}</h4><p>{item.text}</p></article>)}
+            </motion.section>
+            {leadership.length > 0 && (
+              <motion.section className="foundation-panel foundation-panel-leadership" aria-labelledby="organization-community-title" variants={fadeUp} initial="hidden" whileInView="visible" viewport={revealViewport}>
+                <h3 className="foundation-panel-head" id="organization-community-title"><Users size={17} aria-hidden="true" /> {copy.experience.leadership}</h3>
+                <div className="foundation-panel-records">
+                  {leadership.map((item) => (
+                    <article className="leadership-record" key={item.id}>
+                      <span>{item.id}{item.period ? ` / ${item.period}` : ''}</span>
+                      <h4>{item.title}</h4>
+                      {item.organization && <p className="foundation-record-organization">{item.organization}</p>}
+                      <p>{item.text}</p>
+                    </article>
+                  ))}
+                </div>
+              </motion.section>
+            )}
           </div>
         </section>
 

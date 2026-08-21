@@ -3,7 +3,17 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowUpRight, RotateCw } from 'lucide-react'
 import { motionEase, revealViewport } from '../motion/variants'
 
-const categoryOrder = ['all', 'backend', 'frontend', 'mobile', 'systems', 'infrastructure']
+const categoryOrder = [
+  'all',
+  'backend',
+  'frontend',
+  'data',
+  'infrastructure',
+  'networking',
+  'ai',
+  'mobile',
+  'systems',
+]
 
 export default function SkillsMatrix({ skills, copy, printMode = false }) {
   const [filter, setFilter] = useState('all')

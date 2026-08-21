@@ -1,13 +1,13 @@
 # Azis Zuhri Pratomo — Interactive Engineering Dossier
 
-A responsive React + Vite portfolio for Azis Zuhri Pratomo, S.Tr.Kom., aligned with the supplied CV and project documentation.
+A responsive React + Vite portfolio for Azis Zuhri Pratomo, S.Tr.Kom., aligned with the latest supplied professional context and project documentation.
 
 ## Included experience
 
 - English and Indonesian content, with English as the first-visit default
 - Saved language preference and `?lang=en` / `?lang=id` URL overrides
-- CV-aligned profile, 13 listed skills, three experience records, and two education records
-- Ten project case files: five described in the CV and five screenshot-documented products
+- Current profile, six technical capability domains, four experience records, two education records, and three organization/community records
+- Ten project case files combining the latest professional context, the supplied CV, and screenshot-documented product evidence
 - All 72 supplied project screenshots connected to their case galleries
 - Direct ATS-labelled CV download sourced from `public/documentations/cv/`
 - Print output sourced from the live portfolio DOM, preserving the active theme, profile photo, component styling, and every portfolio record
@@ -19,11 +19,11 @@ The interface keeps the existing engineering-dossier design system. Motion behav
 
 ## Content integrity
 
-The CV is the source of truth for identity, skills, employment history, education, roles, dates, and named case-study technologies. Employer names are intentionally not inferred because they are absent from the supplied CV.
+The latest professional context supplied for this portfolio is the current web-content source of truth for identity, competencies, employment history, education, organization/community involvement, roles, and dates. It describes four professional experience records from Bakoelomah.com through the current Head Software Engineer role at Argo Manunggal Group.
 
-The 2026 WISE, Hatch, Argo Learning, Celestia, and Viatelecom records use only behavior visible in the supplied screenshots. Where the CV does not identify a role, date, impact metric, or stack for a product, the interface labels it as screenshot-backed documentation instead of presenting an unsupported claim.
+The WISE, Hatch, Argo Learning, Celestia, and Viatelecom records combine only the explicitly supplied professional context with behavior visible in the supplied screenshots. Where neither source identifies an impact metric, implementation detail, or product-specific stack, the interface avoids presenting an unsupported claim.
 
-The downloadable source is the supplied combined CV and portfolio PDF. The browser download name is `Azis_Zuhri_Pratomo_CV_ATS.pdf` to match the requested action label.
+The current downloadable source remains the previously supplied combined CV and portfolio PDF, served as `Azis_Zuhri_Pratomo_CV_ATS.pdf`. That PDF may predate the latest professional context used by the website and should be replaced with an updated export later to restore exact web-to-PDF synchronization.
 
 ## Technology
 
