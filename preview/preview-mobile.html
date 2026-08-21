@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AZP Mobile Portfolio Preview</title>
+  <style>
+    @page { size: 390px 844px; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; width: 390px; height: 844px; overflow: hidden; }
+    body {
+      background:
+        radial-gradient(circle at 82% 28%, rgba(159,239,0,.08), transparent 210px),
+        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px),
+        #080b09;
+      background-size: auto, 38px 38px, 38px 38px, auto;
+      color: #f1f4eb;
+      font-family: Inter, Arial, sans-serif;
+      padding: 14px 14px 70px;
+    }
+    .frame { position: relative; height: 760px; border: 1px solid #344039; padding: 14px 16px 18px; overflow: hidden; }
+    .frame:before,.frame:after { content:"+"; position:absolute; color:#647067; font:12px monospace; }
+    .frame:before { left:7px; top:58px; } .frame:after { right:7px; top:58px; }
+    header { display:flex; align-items:center; justify-content:space-between; padding-bottom:13px; border-bottom:1px solid #344039; }
+    .brand { display:flex; align-items:center; gap:10px; }
+    .mark { width:34px; height:34px; display:grid; place-items:center; background:#9fef00; color:#080b09; font:bold 12px monospace; }
+    .brand b,.brand small { display:block; }
+    .brand b { font:800 9px monospace; letter-spacing:.08em; }
+    .brand small { margin-top:3px; color:#96a095; font:700 6px monospace; letter-spacing:.08em; }
+    .live { display:flex; align-items:center; gap:6px; color:#96a095; font:700 7px monospace; letter-spacing:.08em; }
+    .live i { width:6px; height:6px; border-radius:50%; background:#9fef00; box-shadow:0 0 9px #9fef00; }
+    .meta { display:flex; justify-content:space-between; margin-top:13px; color:#96a095; font:700 6px monospace; letter-spacing:.08em; }
+    .status { margin-top:27px; display:flex; align-items:center; gap:7px; color:#9fef00; font:800 7px monospace; letter-spacing:.09em; }
+    .status i { width:6px; height:6px; border-radius:50%; background:#9fef00; }
+    .role { margin:22px 0 12px; padding-left:11px; border-left:3px solid #9fef00; color:#96a095; font:700 7px/1.55 monospace; letter-spacing:.07em; }
+    h1 { margin:0; text-transform:uppercase; font-weight:900; letter-spacing:-.075em; line-height:.82; }
+    h1 span { display:block; font-size:54px; }
+    h1 em { display:block; padding-right:4px; color:#9fef00; font-size:58px; font-style:italic; font-weight:500; }
+    .intro { margin:24px 0 0; color:#d8ded3; font-size:14px; line-height:1.55; letter-spacing:-.02em; }
+    .cta { display:flex; justify-content:space-between; align-items:center; margin-top:20px; min-height:44px; padding:0 14px; background:#9fef00; color:#080b09; font:800 8px monospace; letter-spacing:.05em; text-transform:uppercase; }
+    .identity { position:relative; margin-top:22px; padding:13px; border:1px solid #344039; background:#111712; box-shadow:7px 7px 0 rgba(159,239,0,.11); }
+    .identity-head { display:flex; justify-content:space-between; color:#96a095; font:700 6px monospace; letter-spacing:.08em; }
+    .identity-head b { color:#9fef00; }
+    .id-grid { display:grid; grid-template-columns:1fr 1fr; gap:9px 12px; margin-top:14px; padding-top:12px; border-top:1px solid #344039; }
+    .id-grid small,.id-grid strong { display:block; }
+    .id-grid small { color:#647067; font:700 6px monospace; letter-spacing:.08em; }
+    .id-grid strong { margin-top:4px; font-size:9px; }
+    .verified { margin-top:12px; padding-top:10px; border-top:1px solid #344039; color:#9fef00; font:800 6px monospace; letter-spacing:.06em; }
+    .barcode { display:flex; gap:2px; height:24px; margin-top:10px; }
+    .barcode i { display:block; width:2px; background:#f1f4eb; }
+    .barcode i:nth-child(3n) { width:4px; } .barcode i:nth-child(4n) { width:1px; }
+    .stamp { position:absolute; right:10px; bottom:9px; transform:rotate(-8deg); padding:6px 8px; border:2px solid #ff625b; color:#ff625b; text-align:center; font:800 7px monospace; letter-spacing:.06em; }
+    .nav { position:absolute; left:14px; right:14px; bottom:8px; height:54px; display:grid; grid-template-columns:repeat(7,1fr); border:1px solid #344039; background:#101510; }
+    .nav div { display:grid; place-items:center; align-content:center; gap:3px; color:#647067; border-right:1px solid #252f29; font:700 5px monospace; text-transform:uppercase; }
+    .nav div:last-child { border-right:0; }
+    .nav span { font-size:6px; }
+    .nav .active { color:#080b09; background:#9fef00; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <div class="brand"><span class="mark">AZP</span><div><b>ENGINEERING DOSSIER</b><small>ARCHIVE / AZP-021</small></div></div>
+      <div class="live"><i></i> RECORD ACTIVE</div>
+    </header>
+    <div class="meta"><span>PORTFOLIO // 2026</span><span>JAKARTA / GMT+7</span></div>
+    <div class="status"><i></i> OPEN TO STRATEGIC OPPORTUNITIES</div>
+    <div class="role">HEAD SOFTWARE ENGINEER<br>SOFTWARE SOLUTION ARCHITECT<br>FULL-STACK ENGINEER</div>
+    <h1><span>AZIS ZUHRI</span><em>PRATOMO</em></h1>
+    <p class="intro">I turn cross-business requirements into scalable digital systems — from architecture and APIs to infrastructure, delivery, and production operations.</p>
+    <div class="cta"><span>Inspect selected systems</span><b>→</b></div>
+    <div class="identity">
+      <div class="identity-head"><span>SUBJECT DOSSIER // VERIFIED SPEC</span><b>● VERIFIED</b></div>
+      <div class="id-grid">
+        <div><small>NAME</small><strong>AZIS ZUHRI PRATOMO</strong></div>
+        <div><small>ROLE</small><strong>HEAD SOFTWARE ENGINEER</strong></div>
+        <div><small>MODE</small><strong>ARCHITECT + BUILDER</strong></div>
+        <div><small>BASE</small><strong>JAKARTA, INDONESIA</strong></div>
+      </div>
+      <div class="verified">✓ PRODUCTION-ORIENTED ENGINEERING RECORD</div>
+      <div class="barcode"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="stamp">PRODUCTION<br>VERIFIED</div>
+    </div>
+  </div>
+  <div class="nav"><div class="active"><span>01</span>Cover</div><div><span>02</span>Profile</div><div><span>03</span>Skills</div><div><span>04</span>Work</div><div><span>05</span>Process</div><div><span>06</span>Career</div><div><span>07</span>Contact</div></div>
+</body>
+</html>
